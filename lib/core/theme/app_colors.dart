@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 
 class AppColors {
-  static const Color primary = Color.fromARGB(254, 160, 34, 12);
+  static const Color primary = Color(0xFFCF0624);
   static const Color accent = Color.fromARGB(253, 25, 7, 228);
 
-  static const Color backgrond = Color(0xFFF8FAFC);
-  static const Color sureface = Color(0xFFFFFFFF);
+  static const Color backgrond = Color(0xFFF1F5F9);
+  static const Color sureface = Color(0xFFF1F5F9);
   static const Color border = Color(0xFF2E80FF);
 
   static const Color textPrimary = Color(0xFF0F172A);

@@ -7,6 +7,13 @@ class AppTypography {
   static const String fontFamily = "Inter";
 
   static const TextTheme textTheme = TextTheme(
+    headlineLarge: TextStyle(
+      fontFamily: fontFamily,
+      fontSize: 32,
+      fontWeight: FontWeight.w700,
+      color: AppColors.primary,
+      height: 1.4,
+    ),
     headlineMedium: TextStyle(
       fontFamily: fontFamily,
       fontSize: 24,

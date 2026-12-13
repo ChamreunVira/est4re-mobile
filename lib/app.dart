@@ -1,3 +1,5 @@
+import 'package:estore_mobile/core/theme/app_theme.dart';
+import 'package:estore_mobile/features/welcome/welcome_screen.dart';
 import 'package:flutter/material.dart';
 
 class App extends StatelessWidget {
@@ -7,7 +9,8 @@ class App extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: Container(child: Text('Hello Guy.')),
+      theme: AppTheme.light,
+      home: WelcomeScreen(),
     );
   }
 }

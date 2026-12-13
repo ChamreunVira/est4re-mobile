@@ -16,7 +16,7 @@ class AppTheme {
         primary: AppColors.primary,
         secondary: AppColors.accent,
         surface: AppColors.sureface,
-        error: AppColors.error
+        error: AppColors.error,
       ),
       textTheme: AppTypography.textTheme,
       appBarTheme: const AppBarTheme(
@@ -30,13 +30,13 @@ class AppTheme {
           backgroundColor: AppColors.primary,
           foregroundColor: Colors.white,
           minimumSize: const Size(double.infinity, 48),
-          shape: const RoundedRectangleBorder(borderRadius: AppSpacing.radiusMd),
-          textStyle: AppTypography.textTheme.labelLarge
-        )
+          shape: const RoundedRectangleBorder(
+            borderRadius: AppSpacing.radiusMd,
+          ),
+          textStyle: AppTypography.textTheme.labelLarge,
+        ),
       ),
-      inputDecorationTheme: InputDecorationTheme(
-        filled: true,
-      )
+      inputDecorationTheme: InputDecorationTheme(filled: true),
     );
   }
 }
