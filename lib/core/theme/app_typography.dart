@@ -14,6 +14,7 @@ class AppTypography {
       color: AppColors.primary,
       height: 1.4,
     ),
+
     headlineMedium: TextStyle(
       fontFamily: fontFamily,
       fontSize: 24,
