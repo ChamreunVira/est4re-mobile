@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 class AppTypography {
   AppTypography._();
 
-  static const String fontFamily = "Inter";
+  static const String fontFamily = "PlusJakartaSans";
 
   static const TextTheme textTheme = TextTheme(
     headlineLarge: TextStyle(

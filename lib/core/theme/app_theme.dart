@@ -32,14 +32,18 @@ class AppTheme {
 
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
-          backgroundColor: AppColors.primary,
-          foregroundColor: Colors.white,
-          disabledBackgroundColor: AppColors.primary.withValues(alpha: 0.4),
-          disabledForegroundColor: Colors.white70,
-          minimumSize: const Size(double.infinity, 50),
+          backgroundColor: AppColors.surface,
+          foregroundColor: AppColors.textPrimary,
+          elevation: 0,
           shape: const RoundedRectangleBorder(
-            borderRadius: AppSpacing.radiusMd,
+            borderRadius: AppSpacing.radiusMd
           ),
+          // disabledBackgroundColor: AppColors.primary.withValues(alpha: 0.4),
+          // disabledForegroundColor: Colors.white70,
+          // minimumSize: const Size(double.infinity, 50),
+          // shape: const RoundedRectangleBorder(
+          //   borderRadius: AppSpacing.radiusMd,
+          // ),
           textStyle: AppTypography.textTheme.labelSmall?.copyWith(
             fontWeight: FontWeight.w600,
           ),
